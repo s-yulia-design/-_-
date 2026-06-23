@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запись — PetLab studio</title>
+  <meta name="description" content="Записаться на груминг в PetLab studio, Волгоград">
+  <link rel="icon" href="images/logo-mark.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo-mark.jpg" alt="PetLab studio">
+        <span>PetLab studio</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">О мастере</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="booking.html" class="btn btn-primary active">Записаться</a>
+      </nav>
+      <button class="menu-btn" id="menu-btn" aria-label="Меню">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="about.html">О мастере</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="booking.html" class="btn btn-primary btn-block">Записаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-header container">
+      <h1>Запись на груминг</h1>
+      <p>Заполните форму — откроется WhatsApp с готовым сообщением</p>
+      <p class="hero-promo mt-2">Подарок на первое посещение!</p>
+    </div>
+
+    <section class="section container">
+      <div class="card form-card" id="booking-form-wrap">
+        <form id="booking-form">
+          <div class="form-group">
+            <label for="service">Услуга *</label>
+            <select id="service" name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Комплекс «Стрижка»</option>
+              <option>Гигиеническая стрижка</option>
+              <option>Груминг для щенков и котят</option>
+              <option>Мытьё и уход</option>
+              <option>Экспресс-линька</option>
+              <option>Экспресс-линька для кошек</option>
+              <option>SPA-уход</option>
+              <option>Вычёсывание колтунов</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Желаемая дата *</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label for="time">Желаемое время *</label>
+            <input type="time" id="time" name="time" required>
+          </div>
+          <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input type="text" id="name" name="name" required placeholder="Как к вам обращаться">
+          </div>
+          <div class="form-group">
+            <label for="phone">Телефон *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+7 (999) 123-45-67">
+          </div>
+          <div class="form-group">
+            <label for="pet">Кличка питомца *</label>
+            <input type="text" id="pet" name="pet" required>
+          </div>
+          <div class="form-group">
+            <label for="breed">Порода</label>
+            <input type="text" id="breed" name="breed" placeholder="Необязательно">
+          </div>
+          <div class="form-group">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" placeholder="Особенности поведения, пожелания..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Отправить в WhatsApp</button>
+        </form>
+
+        <div id="booking-success" style="display:none;text-align:center;padding:2rem 0;">
+          <p style="font-size:3rem;margin-bottom:1rem;">✅</p>
+          <h2 style="margin-bottom:0.5rem;">Заявка готова!</h2>
+          <p style="color:var(--muted-fg);">Если WhatsApp не открылся, позвоните: <a href="tel:+79918480338">+7 (991) 848-03-38</a></p>
+        </div>
+      </div>
+
+      <p class="text-center mt-8" style="font-size:0.875rem;color:var(--muted-fg);">
+        Или напишите напрямую:
+        <a href="https://t.me/petlab_studio" target="_blank" rel="noopener">Telegram</a> ·
+        <a href="tel:+79918480338">Позвонить</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid container">
+      <div>
+        <div class="footer-logo">
+          <img src="images/logo-mark.jpg" alt="PetLab studio">
+          <span>PetLab studio</span>
+        </div>
+        <p style="font-size:0.875rem;color:var(--muted-fg);">Студия груминга с заботой о каждом питомце</p>
+      </div>
+      <div style="font-size:0.875rem;">
+        <p>📞 <a href="tel:+79918480338">+7 (991) 848-03-38</a></p>
+        <p>📍 г. Волгоград, пр. им. В.И. Ленина, 51А</p>
+        <p>🕐 Пн–Вс: 10:30–19:00</p>
+      </div>
+      <div>
+        <p style="font-weight:500;margin-bottom:0.5rem;">Мы в соцсетях</p>
+        <div class="footer-links">
+          <a href="https://t.me/petlab_studio" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://instagram.com/petlab_studio" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/message/EAT7JC4Q6GEEN1" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 PetLab studio. Волгоград.</div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
